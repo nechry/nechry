@@ -107,7 +107,7 @@ Thank you in advance!
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-589.85%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-600.67%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -124,10 +124,10 @@ Thank you in advance!
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                268 commits         ███████░░░░░░░░░░░░░░░░░░   28.00 % 
-🌆 Daytime                354 commits         █████████░░░░░░░░░░░░░░░░   36.99 % 
-🌃 Evening                325 commits         ████████░░░░░░░░░░░░░░░░░   33.96 % 
-🌙 Night                  10 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
+🌞 Morning                391 commits         ███████░░░░░░░░░░░░░░░░░░   29.49 % 
+🌆 Daytime                510 commits         ██████████░░░░░░░░░░░░░░░   38.46 % 
+🌃 Evening                410 commits         ████████░░░░░░░░░░░░░░░░░   30.92 % 
+🌙 Night                  15 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
 ```
 
 
