@@ -100,10 +100,10 @@ Thank you in advance!
 
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [spie-ics-ag/meraki2azure_ad](https://github.com/spie-ics-ag/meraki2azure_ad)<br>
-2. 💪 Opened PR [#869](undefined) in [NanoVNA-Saver/nanovna-saver](https://github.com/NanoVNA-Saver/nanovna-saver)<br>
-3. ⭐ Starred [founder4/proxmark5-mcp](https://github.com/founder4/proxmark5-mcp)<br>
-4. ⬆️ Pushed undefined commit(s) to [spie-ics-ag/meraki2azure_ad](https://github.com/spie-ics-ag/meraki2azure_ad)<br>
-5. 🔱 Forked [nechry/pentest-ai-agents](https://github.com/nechry/pentest-ai-agents) from [0xSteph/pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents)<br>
+2. ⬆️ Pushed undefined commit(s) to [spie-ics-ag/meraki2azure_ad](https://github.com/spie-ics-ag/meraki2azure_ad)<br>
+3. 💪 Opened PR [#869](undefined) in [NanoVNA-Saver/nanovna-saver](https://github.com/NanoVNA-Saver/nanovna-saver)<br>
+4. ⭐ Starred [founder4/proxmark5-mcp](https://github.com/founder4/proxmark5-mcp)<br>
+5. ⬆️ Pushed undefined commit(s) to [spie-ics-ag/meraki2azure_ad](https://github.com/spie-ics-ag/meraki2azure_ad)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-0%20secs-blue?style=flat)
